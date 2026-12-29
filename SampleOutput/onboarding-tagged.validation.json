@@ -1,0 +1,437 @@
+{
+  "filePath": "",
+  "pdfVersion": "1.7",
+  "status": "Passed",
+  "isPass": true,
+  "documentTitle": "Northwind employee onboarding guide",
+  "documentLanguage": "en-US",
+  "findings": [
+    {
+      "ruleId": "PDF-HEADER",
+      "category": "PDF Syntax",
+      "severity": "Error",
+      "passed": true,
+      "message": "Found PDF header %PDF-1.7."
+    },
+    {
+      "ruleId": "PDF-XREF",
+      "category": "PDF Syntax",
+      "severity": "Warning",
+      "passed": true,
+      "message": "Cross-reference table/stream appears present."
+    },
+    {
+      "ruleId": "UA-SECURITY-ENCRYPTED",
+      "category": "Security",
+      "severity": "Info",
+      "passed": true,
+      "message": "No encryption dictionary detected."
+    },
+    {
+      "ruleId": "UA-CONFORMANCE",
+      "category": "Metadata",
+      "severity": "Info",
+      "passed": true,
+      "message": "PDF/UA-1 conformance declaration found in XMP."
+    },
+    {
+      "ruleId": "PDFA-CONFORMANCE",
+      "category": "Metadata",
+      "severity": "Info",
+      "passed": true,
+      "message": "No PDF/A conformance declaration found (not required for PDF/UA)."
+    },
+    {
+      "ruleId": "UA-CATALOG",
+      "category": "Document Settings",
+      "severity": "Error",
+      "passed": true,
+      "message": "Catalog dictionary present."
+    },
+    {
+      "ruleId": "UA-MARKED",
+      "category": "Structure Tree",
+      "severity": "Error",
+      "passed": true,
+      "message": "/MarkInfo \u003C\u003C /Marked true \u003E\u003E found (Tagged PDF)."
+    },
+    {
+      "ruleId": "UA-STRUCT",
+      "category": "Structure Tree",
+      "severity": "Error",
+      "passed": true,
+      "message": "/StructTreeRoot present."
+    },
+    {
+      "ruleId": "UA-MCID-ANCHOR",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "Marked content (/MCID) present and at least one page has /StructParents anchors."
+    },
+    {
+      "ruleId": "UA-TEXT-MAPPING",
+      "category": "Fonts",
+      "severity": "Info",
+      "passed": true,
+      "message": "Font ToUnicode maps present (text is likely accessible)."
+    },
+    {
+      "ruleId": "UA-LANG",
+      "category": "Natural Language",
+      "severity": "Error",
+      "passed": true,
+      "message": "/Lang present at document/page level."
+    },
+    {
+      "ruleId": "UA-LANG-FORMAT",
+      "category": "Natural Language",
+      "severity": "Info",
+      "passed": true,
+      "message": "/Lang value \u0022en-US\u0022 is recognized as a language identifier."
+    },
+    {
+      "ruleId": "UA-METADATA",
+      "category": "Metadata",
+      "severity": "Warning",
+      "passed": true,
+      "message": "XMP metadata packet detected."
+    },
+    {
+      "ruleId": "UA-TITLE",
+      "category": "Metadata",
+      "severity": "Error",
+      "passed": true,
+      "message": "Document title found (Info or XMP dc:title)."
+    },
+    {
+      "ruleId": "UA-TABS",
+      "category": "Document Settings",
+      "severity": "Warning",
+      "passed": true,
+      "message": "Page /Tabs setting present."
+    },
+    {
+      "ruleId": "UA-EMBEDDED-FILES",
+      "category": "Embedded Files",
+      "severity": "Info",
+      "passed": true,
+      "message": "No embedded files detected."
+    },
+    {
+      "ruleId": "UA-DISPLAY-DOCTITLE",
+      "category": "Document Settings",
+      "severity": "Info",
+      "passed": true,
+      "message": "Viewer preferences request the document title in the window title."
+    },
+    {
+      "ruleId": "UA-ROLEMAP",
+      "category": "Role Mapping",
+      "severity": "Info",
+      "passed": true,
+      "message": "No custom structure roles detected."
+    },
+    {
+      "ruleId": "UA-FONTS",
+      "category": "Fonts",
+      "severity": "Info",
+      "passed": true,
+      "message": "Font dictionaries detected: 2."
+    },
+    {
+      "ruleId": "UA-FONT-UNICODE",
+      "category": "Fonts",
+      "severity": "Info",
+      "passed": true,
+      "message": "All non-standard detected font dictionaries reference ToUnicode maps."
+    },
+    {
+      "ruleId": "UA-FONT-EMBEDDED",
+      "category": "Fonts",
+      "severity": "Info",
+      "passed": true,
+      "message": "Embedded font file references detected: 2."
+    },
+    {
+      "ruleId": "UA-STRUCT-PARENTTREE",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "/ParentTree present for structure tree."
+    },
+    {
+      "ruleId": "UA-STRUCT-PARENTTREE-NEXTKEY",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "/ParentTreeNextKey present."
+    },
+    {
+      "ruleId": "UA-STRUCT-ELEM-PARENT",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "All detected structure element objects reference a parent structure object."
+    },
+    {
+      "ruleId": "UA-HEADINGS",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Headings detected: 5; numbered: 5; generic /H: 0."
+    },
+    {
+      "ruleId": "UA-HEADING-ORDER",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Numbered heading levels do not skip levels."
+    },
+    {
+      "ruleId": "UA-FIG-ALT",
+      "category": "Alternate Descriptions",
+      "severity": "Info",
+      "passed": true,
+      "message": "Figures detected: 1; descriptive text tokens (/Alt or /ActualText): 1."
+    },
+    {
+      "ruleId": "UA-LINK-DESC",
+      "category": "Content",
+      "severity": "Info",
+      "passed": true,
+      "message": "Links: 1; all appear to have nearby tooltip/contents/ActualText."
+    },
+    {
+      "ruleId": "UA-FORMS-TU",
+      "category": "Content",
+      "severity": "Info",
+      "passed": true,
+      "message": "No forms detected."
+    },
+    {
+      "ruleId": "UA-TABLE-A-SUMMARY",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Tables: 1; all have /A with /Summary."
+    },
+    {
+      "ruleId": "UA-TABLE-HEADERS",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Tables with headers: OK=1, missing/invalid=0."
+    },
+    {
+      "ruleId": "UA-SUSPECTS",
+      "category": "General",
+      "severity": "Info",
+      "passed": true,
+      "message": "Catalog MarkInfo /Suspects is not set."
+    },
+    {
+      "ruleId": "UA-STRUCT-DOCUMENT-ROOT",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "No misplaced /Document structure element detected."
+    },
+    {
+      "ruleId": "UA-STRUCT-ROOT-ROLE",
+      "category": "Structure Tree",
+      "severity": "Info",
+      "passed": true,
+      "message": "Root structure element roles look appropriate."
+    },
+    {
+      "ruleId": "UA-LIST-LI-PARENT",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "List item structure elements are children of list elements."
+    },
+    {
+      "ruleId": "UA-LIST-PART-PARENT",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "List labels and list bodies are children of list item elements."
+    },
+    {
+      "ruleId": "UA-NOTE-ID",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Note structure elements include IDs where applicable."
+    },
+    {
+      "ruleId": "UA-NOTE-ID-UNIQUE",
+      "category": "Structure Elements",
+      "severity": "Info",
+      "passed": true,
+      "message": "Note IDs are unique."
+    },
+    {
+      "ruleId": "UA-OC-NAME",
+      "category": "Optional Content",
+      "severity": "Info",
+      "passed": true,
+      "message": "Optional content group names are present where optional content is used."
+    },
+    {
+      "ruleId": "UA-OC-AS",
+      "category": "Optional Content",
+      "severity": "Info",
+      "passed": true,
+      "message": "Optional content configuration /AS entry not detected."
+    },
+    {
+      "ruleId": "UA-XFA-DYNAMIC",
+      "category": "XFA",
+      "severity": "Info",
+      "passed": true,
+      "message": "No XFA entry detected."
+    },
+    {
+      "ruleId": "UA-NAV-OUTLINES",
+      "category": "Navigation",
+      "severity": "Info",
+      "passed": true,
+      "message": "No document outlines detected."
+    },
+    {
+      "ruleId": "UA-NAV-PAGE-LABELS",
+      "category": "Navigation",
+      "severity": "Info",
+      "passed": true,
+      "message": "Page labels detected; semantic page label review may be required."
+    },
+    {
+      "ruleId": "UA-ANNOT-SUBTYPE",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "Annotation subtypes are standard where annotations are present."
+    },
+    {
+      "ruleId": "UA-ANNOT-TRAPNET",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "No TrapNet annotation detected."
+    },
+    {
+      "ruleId": "UA-ANNOT-STRUCTPARENT",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "Annotations include /StructParent entries where applicable."
+    },
+    {
+      "ruleId": "UA-ANNOT-LINK-STRUCT",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "Link annotations detected; precise ParentTree/OBJR nesting validation is not implemented."
+    },
+    {
+      "ruleId": "UA-ANNOT-WIDGET-STRUCT",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "No widget annotations detected for form structure nesting check."
+    },
+    {
+      "ruleId": "UA-ANNOT-FILEATTACH-NAME",
+      "category": "Annotations",
+      "severity": "Info",
+      "passed": true,
+      "message": "File attachment annotation file specifications include /F or /UF where applicable."
+    },
+    {
+      "ruleId": "UA-ACTION-MANUAL",
+      "category": "Actions",
+      "severity": "Info",
+      "passed": true,
+      "message": "Action-related dictionaries detected: 46; manual PDF/UA review may be required."
+    },
+    {
+      "ruleId": "UA-XOBJECT-REF",
+      "category": "XObjects",
+      "severity": "Info",
+      "passed": true,
+      "message": "No reference XObjects detected."
+    },
+    {
+      "ruleId": "UA-XOBJECT-FORM-STRUCT",
+      "category": "XObjects",
+      "severity": "Info",
+      "passed": true,
+      "message": "Form XObjects include structure parent anchors where applicable."
+    }
+  ],
+  "tableSummaries": [
+    {
+      "index": 1,
+      "summaryText": "First-week onboarding schedule with day, activity and contact columns.",
+      "summaryRaw": "(\u00FE\u00FF\u0000F\u0000i\u0000r\u0000s\u0000t\u0000-\u0000w\u0000e\u0000e\u0000k\u0000 \u0000o\u0000n\u0000b\u0000o\u0000a\u0000r\u0000d\u0000i\u0000n\u0000g\u0000 \u0000s\u0000c\u0000h\u0000e\u0000d\u0000u\u0000l\u0000e\u0000 \u0000w\u0000i\u0000t\u0000h\u0000 \u0000d\u0000a\u0000y\u0000,\u0000 \u0000a\u0000c\u0000t\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000a\u0000n\u0000d\u0000 \u0000c\u0000o\u0000n\u0000t\u0000a\u0000c\u0000t\u0000 \u0000c\u0000o\u0000l\u0000u\u0000m\u0000n\u0000s\u0000.)",
+      "hasOTable": true,
+      "source": "Obj 33: A",
+      "thTotal": 3,
+      "thWithScope": 3,
+      "tdWithHeaders": 0,
+      "headersOk": true,
+      "headersApplicable": true
+    }
+  ],
+  "links": [
+    {
+      "index": 1,
+      "linkText": "Text Control product website",
+      "linkTextRaw": "(\u00FE\u00FF\u0000T\u0000e\u0000x\u0000t\u0000 \u0000C\u0000o\u0000n\u0000t\u0000r\u0000o\u0000l\u0000 \u0000p\u0000r\u0000o\u0000d\u0000u\u0000c\u0000t\u0000 \u0000w\u0000e\u0000b\u0000s\u0000i\u0000t\u0000e)",
+      "targetType": "URI",
+      "targetValue": "https://www.textcontrol.com/",
+      "targetRaw": "(https://www.textcontrol.com/)",
+      "source": "Annot obj 9"
+    }
+  ],
+  "figures": [
+    {
+      "index": 1,
+      "altText": "A three-stage document workflow: prepare the source, review the content, then publish the document.",
+      "altRaw": "(\u00FE\u00FF\u0000A\u0000 \u0000t\u0000h\u0000r\u0000e\u0000e\u0000-\u0000s\u0000t\u0000a\u0000g\u0000e\u0000 \u0000d\u0000o\u0000c\u0000u\u0000m\u0000e\u0000n\u0000t\u0000 \u0000w\u0000o\u0000r\u0000k\u0000f\u0000l\u0000o\u0000w\u0000:\u0000 \u0000p\u0000r\u0000e\u0000p\u0000a\u0000r\u0000e\u0000 \u0000t\u0000h\u0000e\u0000 \u0000s\u0000o\u0000u\u0000r\u0000c\u0000e\u0000,\u0000 \u0000r\u0000e\u0000v\u0000i\u0000e\u0000w\u0000 \u0000t\u0000h\u0000e\u0000 \u0000c\u0000o\u0000n\u0000t\u0000e\u0000n\u0000t\u0000,\u0000 \u0000t\u0000h\u0000e\u0000n\u0000 \u0000p\u0000u\u0000b\u0000l\u0000i\u0000s\u0000h\u0000 \u0000t\u0000h\u0000e\u0000 \u0000d\u0000o\u0000c\u0000u\u0000m\u0000e\u0000n\u0000t\u0000.)",
+      "source": "Figure obj 28"
+    }
+  ],
+  "forms": [],
+  "standards": [
+    {
+      "standard": "PDF/UA",
+      "part": "1",
+      "conformance": null,
+      "source": "XMP"
+    }
+  ],
+  "diagnostics": {
+    "signatures": {
+      "hasSignatures": false,
+      "count": 0,
+      "allSignatureBytesIntact": false,
+      "allCoverWholeDocument": false,
+      "items": []
+    },
+    "encryption": {
+      "isEncrypted": false,
+      "filter": null,
+      "subFilter": null,
+      "version": null,
+      "revision": null,
+      "keyLength": null,
+      "permissions": null,
+      "requiresPassword": false,
+      "validationBlocked": false,
+      "message": "No encryption dictionary detected."
+    }
+  }
+}

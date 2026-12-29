@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "TXTextControl.PDF.Validation": {
+        "type": "Direct",
+        "requested": "[34.1.0, )",
+        "resolved": "34.1.0",
+        "contentHash": "DV3rjioOkWLy43loZzJXaauUhWOqOF0dlDEvJbsnMitExGwasOvzJcMPfnAqjwZ4Mj1iPi2v20/nTyuWK3XFAw=="
+      },
+      "TXTextControl.TextControl.WinForms.SDK": {
+        "type": "Direct",
+        "requested": "[34.0.5, )",
+        "resolved": "34.0.5",
+        "contentHash": "33syhBapR7rN0j30y+O7igCVKChhRy0gguKLIQvSglw2OcIO9vyfBFi5Dm+hxlJrlbxgxOCiCmPDE9gRsWMh5g=="
+      }
+    }
+  }
+}
